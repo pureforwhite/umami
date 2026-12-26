@@ -1,5 +1,13 @@
+[build]
+command = "pnpm run build"
+publish = ".next"
+
+[build.environment]
+NODE_VERSION = "22"
+DISABLE_TELEMETRY = "1"
+
 [functions]
-included_files = ["node_modules/.geo/**"]
+included_files = ["geo/GeoLite2-City.mmdb"]
 
 [[plugins]]
 package = "@netlify/plugin-nextjs"
